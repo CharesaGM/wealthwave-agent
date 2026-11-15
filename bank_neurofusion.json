@@ -3133,6 +3133,248 @@
     }
    ],
    "caption": "You're hearing 2 Hz right now. Perfect for winding all the way down. 🌙"
+  },
+  {
+   "id": "ne-092-monroe-sleepless-mind",
+   "kind": "story",
+   "slides": [
+    {
+     "type": "hook",
+     "text": "Lying awake replaying your whole day on a loop."
+    },
+    {
+     "type": "body",
+     "title": "A Broadcaster's Hunch",
+     "text": "In the 1970s a radio executive named Robert Monroe asked if sound could change consciousness."
+    },
+    {
+     "type": "body",
+     "title": "Focus 10",
+     "text": "His research found a state he called mind awake, body asleep, calm but alert."
+    },
+    {
+     "type": "body",
+     "title": "The Army Noticed",
+     "text": "In 1983 an officer wrote a report on this research for the US Army."
+    },
+    {
+     "type": "body",
+     "title": "You Can Read It",
+     "text": "Declassified in 2003, it sits in the CIA reading room today, you can google it."
+    },
+    {
+     "type": "cta"
+    }
+   ],
+   "caption": "The research behind this is public, you can go read it yourself. NeuroFusion is built on the same principle 🎧"
+  },
+  {
+   "id": "ne-093-monroe-running-on-empty",
+   "kind": "story",
+   "slides": [
+    {
+     "type": "hook",
+     "text": "Running on empty every day, like your brain forgot how to rest."
+    },
+    {
+     "type": "body",
+     "title": "One Man's Question",
+     "text": "Robert Monroe spent decades in a Virginia lab asking what two tones could do to the brain."
+    },
+    {
+     "type": "body",
+     "title": "Two Tones, One Beat",
+     "text": "One frequency per ear, and the brain creates a third beat that pulls both hemispheres into rhythm."
+    },
+    {
+     "type": "body",
+     "title": "Why The Army Cared",
+     "text": "A 1983 government report studied this research and its effects on focus and state of mind."
+    },
+    {
+     "type": "body",
+     "title": "Still Public Today",
+     "text": "Declassified in 2003, the report sits in the CIA reading room for anyone to read."
+    },
+    {
+     "type": "cta"
+    }
+   ],
+   "caption": "Decades of research behind two simple tones. NeuroFusion is built on the same principle 🧠"
+  },
+  {
+   "id": "ne-094-how-two-tones-build-a-beat",
+   "kind": "diagram",
+   "slides": [
+    {
+     "type": "hook",
+     "text": "Scattered thoughts, racing mind, here is what is actually happening."
+    },
+    {
+     "type": "diagram",
+     "title": "How it works",
+     "left": 200,
+     "right": 206,
+     "text": "Two tones, one per ear, create a felt beat of six hertz."
+    },
+    {
+     "type": "body",
+     "title": "Beta Vs Alpha",
+     "text": "Fast beta keeps you wired and wound up, alpha is calm and focused."
+    },
+    {
+     "type": "body",
+     "title": "Theta Territory",
+     "text": "Slower still, theta is the dreamy state used for visualisation and deep meditation."
+    },
+    {
+     "type": "body",
+     "title": "Delta For Rest",
+     "text": "The slowest waves, delta, are linked to deep dreamless sleep."
+    },
+    {
+     "type": "cta"
+    }
+   ],
+   "caption": "Two numbers in your headphones, one feeling in your head. This is the whole idea 👇"
+  },
+  {
+   "id": "ne-095-visualising-but-nothing-feels-real",
+   "kind": "product",
+   "slides": [
+    {
+     "type": "hook",
+     "text": "You picture the life you want but it never feels real."
+    },
+    {
+     "type": "body",
+     "title": "Stuck In Beta",
+     "text": "When you are stressed your brain stays locked in fast beta waves, the opposite of dreamy focus."
+    },
+    {
+     "type": "body",
+     "title": "The Theta Shift",
+     "text": "A NeuroFusion session is designed to guide your brain down into theta, the visualisation state."
+    },
+    {
+     "type": "body",
+     "title": "What It Feels Like",
+     "text": "Calmer, clearer, like your imagination finally has room to breathe."
+    },
+    {
+     "type": "body",
+     "title": "Tonight's Ritual",
+     "text": "Headphones on, lie down, set one intention, close your eyes and press play."
+    },
+    {
+     "type": "cta"
+    }
+   ],
+   "caption": "If visualising feels like effort, your brain might just be in the wrong state. This is what it's for ✨"
+  },
+  {
+   "id": "ne-096-scattered-mind-nothing-finished",
+   "kind": "product",
+   "slides": [
+    {
+     "type": "hook",
+     "text": "Ten tabs open in your head and nothing getting finished."
+    },
+    {
+     "type": "body",
+     "title": "The Beta Trap",
+     "text": "A scattered mind is often stuck cycling in fast, chaotic beta waves."
+    },
+    {
+     "type": "body",
+     "title": "A Steadier Rhythm",
+     "text": "NeuroFusion layers two tones to guide your brain toward calmer, more focused alpha."
+    },
+    {
+     "type": "body",
+     "title": "The Shift",
+     "text": "Research suggests binaural beats can support attention and lower feelings of stress."
+    },
+    {
+     "type": "body",
+     "title": "How To Start",
+     "text": "Headphones on, pick one task, press play, let your focus settle before you begin."
+    },
+    {
+     "type": "cta"
+    }
+   ],
+   "caption": "Your brain isn't broken, it's just stuck in the wrong gear. This helps it shift 🎧"
+  },
+  {
+   "id": "ne-097-beta-focus-sprint",
+   "kind": "frequency",
+   "beat": 16,
+   "slides": [
+    {
+     "type": "hook",
+     "text": "Staring at your to do list and still not starting."
+    },
+    {
+     "type": "body",
+     "title": "Meet Beta",
+     "text": "Beta waves, around fourteen to eighteen hertz, are the alert switched on state your brain needs to sprint."
+    },
+    {
+     "type": "body",
+     "title": "You Are Hearing It",
+     "text": "Right now you are hearing sixteen hertz, headphones on, this is beta in action."
+    },
+    {
+     "type": "body",
+     "title": "Why It Works",
+     "text": "Your brainwaves tend to follow a rhythm they hear, which is why this can help you lock in."
+    },
+    {
+     "type": "body",
+     "title": "Best Use",
+     "text": "Many listeners use this frequency for short, focused work sprints during the day."
+    },
+    {
+     "type": "cta"
+    }
+   ],
+   "caption": "This is the frequency for when you need to just start. Headphones on, you're hearing it now ⚡"
+  },
+  {
+   "id": "ne-098-delta-deep-rest",
+   "kind": "frequency",
+   "beat": 2,
+   "slides": [
+    {
+     "type": "hook",
+     "text": "Exhausted but your brain still won't fully switch off."
+    },
+    {
+     "type": "body",
+     "title": "Meet Delta",
+     "text": "Delta waves, around two hertz, are the slowest brainwaves, linked to deep dreamless sleep."
+    },
+    {
+     "type": "body",
+     "title": "You Are Hearing It",
+     "text": "Right now you are hearing two hertz, headphones on, this is delta underneath you."
+    },
+    {
+     "type": "body",
+     "title": "Why It Matters",
+     "text": "This is the state your body uses to properly rest and recover overnight."
+    },
+    {
+     "type": "body",
+     "title": "When To Use It",
+     "text": "Many listeners play this at night, right before they want to fully switch off."
+    },
+    {
+     "type": "cta"
+    }
+   ],
+   "caption": "The slowest wave does the deepest work. You're hearing it right now 🌙"
   }
  ]
 }
