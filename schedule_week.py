@@ -26,7 +26,7 @@ STREAMS = [
      "brief": "brief_neurofusion.txt", "hour": 21, "minute": 0, "platforms": ["tiktok"],
      "video": True,   # posts as a video with a real binaural beat playing underneath (headphones on)
      # what kind of post goes out each day (Mon=0 ... Sun=6)
-     "mix": {0: "product", 1: "story", 2: "frequency", 3: "diagram", 4: "story", 5: "frequency", 6: "product"}},
+     "mix": {0: "product", 1: "story", 2: "frequency", 3: "diagram", 4: "bridge", 5: "frequency", 6: "product"}},
 ]
 
 # NeuroFusion post kinds
@@ -35,14 +35,16 @@ STREAMS = [
 #   product : NeuroFusion itself, why it is rare, how to use a session, the void
 #   frequency : one brainwave frequency and what it is said to do (40 Hz gamma "genius frequency",
 #               10 Hz alpha, 6 Hz theta, 2 Hz delta, 15 Hz beta). The video plays THAT exact beat.
+#   bridge  : "marry the two": wordplay + ancient texts (Thomas, Matthew, Ecclesiastes, Kemet, Hermetics) + the real
+#             neuroscience of the two hemispheres and the third tone, told as a story (Dec 2026)
 #   general : entry level binaural beats (old posts without a kind count as this)
-NF_BATCH = {"story": 2, "diagram": 1, "product": 2, "frequency": 2}   # 7 at a time so the writer never runs out of room
+NF_BATCH = {"story": 1, "bridge": 1, "diagram": 1, "product": 2, "frequency": 2}   # 7 at a time so the writer never runs out of room
 NF_BANNED = ["hemi-sync", "hemi sync", "hemisync", "cure", "cures", "treat", "treats", "treatment",
              "guarantee", "guaranteed", "driving", "free trial", "suppressed", "suppress", "mice", "mouse", "rats", "alzheimer", "alzheimers", "alzheimer's"]
 
 # NeuroFusion videos: which binaural beat plays underneath each kind of post (Hz difference between the ears).
 # A "diagram" post plays the exact tones its diagram shows (e.g. 200 Hz left, 210 Hz right = 10 Hz).
-NF_BEATS = {"story": 6.0, "product": 6.0, "general": 10.0}   # 6 Hz theta, 10 Hz alpha
+NF_BEATS = {"story": 6.0, "bridge": 6.0, "product": 6.0, "general": 10.0}   # 6 Hz theta, 10 Hz alpha
 NF_CARRIER = 200.0
 NF_SECONDS_PER_SLIDE = 4.5     # 6 slides = 27 seconds, long enough to read and to feel the beat
 
@@ -139,7 +141,7 @@ def refill(stream, bank, posted):
         mix = f"""
 FEELING FIRST: every hook, whatever its kind, starts from a feeling she recognises (see SELL THE FEELING
 in the brief), and every slideshow ends on the benefit she will feel. Rotate the feelings across the batch.
-KINDS: every slideshow has a "kind". Write exactly: {NF_BATCH["story"]} "story", {NF_BATCH["diagram"]} "diagram",
+KINDS: every slideshow has a "kind". Write exactly: {NF_BATCH["story"]} "story", {NF_BATCH["bridge"]} "bridge", {NF_BATCH["diagram"]} "diagram",
 {NF_BATCH["product"]} "product", {NF_BATCH["frequency"]} "frequency" (see the WEEKLY MIX in the brief).
 A "frequency" slideshow is about ONE brainwave frequency and also has a top level "beat" field:
   the Hz it is about, e.g. "beat": 40 for gamma. The video plays that exact beat underneath.
@@ -150,6 +152,9 @@ A "diagram" slideshow replaces its FIRST body slide with a diagram slide:
   left and right are whole numbers in Hz, right minus left between 4 and 14. The picture is drawn for you.
   The other 3 body slides then explain what that beat does and why NeuroFusion layers it.
 Only "diagram" slideshows may contain a diagram slide.
+A "bridge" slideshow is a STORY in the style of THE BRIDGE STORY in the brief: open on a wordplay or a riddle, reveal one real
+ancient passage (quoted exactly, with its reference), then the real neuroscience, then how NeuroFusion bridges the two.
+Body slide text for a bridge slideshow may run to 26 words so the story can breathe.
 """
     prompt = f"""You write TikTok photo slideshows for this brand. Follow every rule in the brief.
 
