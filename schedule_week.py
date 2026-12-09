@@ -163,6 +163,7 @@ Write {REFILL_COUNT} NEW slideshows.
 Rules:
 - Each one gives one genuinely useful or appetising insight. Tease, never give everything away.
 - No dashes of any kind. Commas and full stops only.
+- Inside any text, quote with curly quotes “ like this ”, NEVER straight double quotes (they break the JSON).
 - Each slideshow: 1 hook slide (max 12 words), exactly 4 body slides (title max 4 words,
   text max 18 words), then a cta slide.
 - Caption: 1 to 2 short sentences, may include 1 or 2 emojis. No hashtags, no links.
